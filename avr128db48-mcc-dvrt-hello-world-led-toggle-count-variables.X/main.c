@@ -47,10 +47,6 @@ void Timer_Callback_1ms(void){
     }
 }
 
-/*
-    Main application
-*/
-
 int main(void)
 {
     SYSTEM_Initialize();
